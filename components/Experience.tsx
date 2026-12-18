@@ -70,14 +70,6 @@ export default function Experience() {
                   className="pt-1"
                 >
                   <p className="font-mono text-theme-accent text-sm leading-relaxed">{exp.period}</p>
-                  {"status" in exp && exp.status && (
-                    <div className="mt-2">
-                      <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-mono bg-theme-accent/10 text-theme-accent border border-theme-accent/30">
-                        <span className="w-1.5 h-1.5 rounded-full bg-theme-accent animate-pulse" />
-                        {exp.status}
-                      </span>
-                    </div>
-                  )}
                   <p className="text-theme-muted text-xs font-mono mt-2 opacity-70">{exp.location}</p>
                 </motion.div>
                 <motion.div
@@ -175,17 +167,9 @@ export default function Experience() {
                         <p className="text-theme-accent font-medium">{exp.company}</p>
                       </div>
                       <div className="text-left md:text-right">
-                        <div className="flex flex-wrap items-center md:justify-end gap-2 mb-1">
-                          <span className="inline-block px-3 py-1 bg-theme-accent/10 text-theme-accent rounded-full text-sm font-medium">
-                            {exp.period}
-                          </span>
-                          {"status" in exp && exp.status && (
-                            <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 bg-emerald-50 text-emerald-700 border border-emerald-200 rounded-full text-xs font-semibold">
-                              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                              {exp.status}
-                            </span>
-                          )}
-                        </div>
+                        <span className="inline-block px-3 py-1 bg-theme-accent/10 text-theme-accent rounded-full text-sm font-medium mb-1">
+                          {exp.period}
+                        </span>
                         <p className="text-slate-500 text-sm">{exp.location}</p>
                       </div>
                     </div>

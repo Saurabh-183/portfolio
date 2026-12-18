@@ -142,7 +142,7 @@ export default function Hero() {
               View Projects
             </a>
             <a
-              href={personal.resume || "https://drive.google.com/file/d/1qVB4yCz0UhHOiTtZUdHW2XlhbMVbR0kS/view?usp=sharing"}
+              href={personal.resume || "https://drive.google.com/file/d/1m-pCj0EBXkJ9md458GZjax90nx7I5GBi/view?usp=sharing"}
               target="_blank"
               rel="noopener noreferrer"
               className="px-8 py-3 border border-theme-accent text-theme-accent font-semibold text-sm tracking-wide hover:bg-theme-accent/10 hover:-translate-y-0.5 transition-all flex items-center gap-2"
@@ -237,7 +237,7 @@ export default function Hero() {
                 Explore Projects
               </a>
               <a
-                href={personal.resume || "https://drive.google.com/file/d/1qVB4yCz0UhHOiTtZUdHW2XlhbMVbR0kS/view?usp=sharing"}
+                href={personal.resume || "https://drive.google.com/file/d/1m-pCj0EBXkJ9md458GZjax90nx7I5GBi/view?usp=sharing"}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-6 py-3.5 bg-white text-slate-900 border border-slate-200 font-medium text-sm hover:bg-slate-50 transition-colors rounded-sm shadow-sm"

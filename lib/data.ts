@@ -2,14 +2,14 @@ export const portfolioData = {
   personal: {
     name: "Saurabh Agnihotri",
     role: "Software Development Engineer (SDE-I)",
-    noticePeriod: "Serving Notice Period",
+    noticePeriod: "Immediate Joiner (LWD: Dec 2026)",
     experience: "2+ Years Experience",
     location: "Gurugram, Haryana, India",
     phone: "+91 8737050286",
     email: "agnihotrisaurabh303@gmail.com",
     github: "https://github.com/Saurabh-183",
     linkedin: "https://www.linkedin.com/in/saurabh181/",
-    resume: "https://drive.google.com/file/d/1qVB4yCz0UhHOiTtZUdHW2XlhbMVbR0kS/view?usp=sharing",
+    resume: "https://drive.google.com/file/d/1m-pCj0EBXkJ9md458GZjax90nx7I5GBi/view?usp=sharing",
     avatarDark: "https://avatars.githubusercontent.com/u/178274919?v=4",
     avatarLight: "https://avatars.githubusercontent.com/u/178274919?v=4", // You can change this to a different image URL for light mode
     summary:
@@ -61,8 +61,7 @@ export const portfolioData = {
     {
       company: "Carbon Crunch",
       role: "Software Developer Engineer - I",
-      period: "May 2026 — Present",
-      status: "Serving Notice Period",
+      period: "Jun 2026 — Dec 2026",
       location: "Noida, Uttar Pradesh",
       points: [
         "Engineered an enterprise multi-tenant compliance SaaS platform managing statutory carbon and energy filings (BEE PAT, MoEFCC CCTS, RCO, CEA) for 109+ industrial operating units across conglomerates (Trident, Kajaria, Chiripal, UltraTech).",
